@@ -1,0 +1,752 @@
+[
+  {
+    "doc_id": 1,
+    "title": "Technologie - Document 1",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Technologie",
+    "length": 343,
+    "keywords": [
+      "L'intelligence",
+      "artificielle",
+      "transforme",
+      "l'industrie",
+      "par"
+    ]
+  },
+  {
+    "doc_id": 2,
+    "title": "Technologie - Document 2",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Technologie",
+    "length": 335,
+    "keywords": [
+      "La",
+      "technologie",
+      "blockchain",
+      "assure",
+      "une"
+    ]
+  },
+  {
+    "doc_id": 3,
+    "title": "Technologie - Document 3",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Technologie",
+    "length": 307,
+    "keywords": [
+      "Le",
+      "cloud",
+      "computing",
+      "révolutionne",
+      "le"
+    ]
+  },
+  {
+    "doc_id": 4,
+    "title": "Technologie - Document 4",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Technologie",
+    "length": 287,
+    "keywords": [
+      "L'Internet",
+      "des",
+      "Objets",
+      "connecte",
+      "les"
+    ]
+  },
+  {
+    "doc_id": 5,
+    "title": "Technologie - Document 5",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Technologie",
+    "length": 303,
+    "keywords": [
+      "La",
+      "cybersécurité",
+      "est",
+      "essentielle",
+      "pour"
+    ]
+  },
+  {
+    "doc_id": 6,
+    "title": "Technologie - Document 6",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Technologie",
+    "length": 315,
+    "keywords": [
+      "Le",
+      "machine",
+      "learning",
+      "permet",
+      "aux"
+    ]
+  },
+  {
+    "doc_id": 7,
+    "title": "Technologie - Document 7",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Technologie",
+    "length": 263,
+    "keywords": [
+      "Les",
+      "big",
+      "data",
+      "nécessitent",
+      "des"
+    ]
+  },
+  {
+    "doc_id": 8,
+    "title": "Technologie - Document 8",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Technologie",
+    "length": 291,
+    "keywords": [
+      "La",
+      "réalité",
+      "virtuelle",
+      "change",
+      "profondément"
+    ]
+  },
+  {
+    "doc_id": 9,
+    "title": "Technologie - Document 9",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Technologie",
+    "length": 251,
+    "keywords": [
+      "Les",
+      "chatbots",
+      "utilisent",
+      "le",
+      "traitement"
+    ]
+  },
+  {
+    "doc_id": 10,
+    "title": "Technologie - Document 10",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Technologie",
+    "length": 247,
+    "keywords": [
+      "La",
+      "5G",
+      "accélère",
+      "considérablement",
+      "la"
+    ]
+  },
+  {
+    "doc_id": 11,
+    "title": "Science - Document 11",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Science",
+    "length": 359,
+    "keywords": [
+      "Le",
+      "réchauffement",
+      "climatique",
+      "est",
+      "un"
+    ]
+  },
+  {
+    "doc_id": 12,
+    "title": "Science - Document 12",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Science",
+    "length": 319,
+    "keywords": [
+      "Les",
+      "découvertes",
+      "en",
+      "génétique",
+      "ouvrent"
+    ]
+  },
+  {
+    "doc_id": 13,
+    "title": "Science - Document 13",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Science",
+    "length": 339,
+    "keywords": [
+      "La",
+      "physique",
+      "quantique",
+      "révolutionne",
+      "l'informatique"
+    ]
+  },
+  {
+    "doc_id": 14,
+    "title": "Science - Document 14",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Science",
+    "length": 299,
+    "keywords": [
+      "Les",
+      "énergies",
+      "renouvelables",
+      "sont",
+      "l'avenir"
+    ]
+  },
+  {
+    "doc_id": 15,
+    "title": "Science - Document 15",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Science",
+    "length": 263,
+    "keywords": [
+      "L'exploration",
+      "spatiale",
+      "continue",
+      "de",
+      "progresser"
+    ]
+  },
+  {
+    "doc_id": 16,
+    "title": "Science - Document 16",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Science",
+    "length": 311,
+    "keywords": [
+      "La",
+      "recherche",
+      "sur",
+      "le",
+      "climat"
+    ]
+  },
+  {
+    "doc_id": 17,
+    "title": "Science - Document 17",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Science",
+    "length": 287,
+    "keywords": [
+      "Les",
+      "neurosciences",
+      "étudient",
+      "le",
+      "fonctionnement"
+    ]
+  },
+  {
+    "doc_id": 18,
+    "title": "Science - Document 18",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Science",
+    "length": 307,
+    "keywords": [
+      "La",
+      "biologie",
+      "synthétique",
+      "crée",
+      "de"
+    ]
+  },
+  {
+    "doc_id": 19,
+    "title": "Science - Document 19",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Science",
+    "length": 275,
+    "keywords": [
+      "La",
+      "chimie",
+      "verte",
+      "réduit",
+      "l'impact"
+    ]
+  },
+  {
+    "doc_id": 20,
+    "title": "Science - Document 20",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Science",
+    "length": 315,
+    "keywords": [
+      "L'astronomie",
+      "découvre",
+      "régulièrement",
+      "de",
+      "nouvelles"
+    ]
+  },
+  {
+    "doc_id": 21,
+    "title": "Économie - Document 21",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Économie",
+    "length": 339,
+    "keywords": [
+      "La",
+      "cryptomonnaie",
+      "devient",
+      "de",
+      "plus"
+    ]
+  },
+  {
+    "doc_id": 22,
+    "title": "Économie - Document 22",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Économie",
+    "length": 279,
+    "keywords": [
+      "Les",
+      "marchés",
+      "financiers",
+      "sont",
+      "souvent"
+    ]
+  },
+  {
+    "doc_id": 23,
+    "title": "Économie - Document 23",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Économie",
+    "length": 291,
+    "keywords": [
+      "L'économie",
+      "circulaire",
+      "réduit",
+      "les",
+      "déchets"
+    ]
+  },
+  {
+    "doc_id": 24,
+    "title": "Économie - Document 24",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Économie",
+    "length": 295,
+    "keywords": [
+      "Les",
+      "startups",
+      "innovent",
+      "dans",
+      "tous"
+    ]
+  },
+  {
+    "doc_id": 25,
+    "title": "Économie - Document 25",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Économie",
+    "length": 287,
+    "keywords": [
+      "Le",
+      "commerce",
+      "électronique",
+      "continue",
+      "de"
+    ]
+  },
+  {
+    "doc_id": 26,
+    "title": "Économie - Document 26",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Économie",
+    "length": 307,
+    "keywords": [
+      "Les",
+      "monnaies",
+      "digitales",
+      "des",
+      "banques"
+    ]
+  },
+  {
+    "doc_id": 27,
+    "title": "Économie - Document 27",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Économie",
+    "length": 307,
+    "keywords": [
+      "L'investissement",
+      "durable",
+      "gagne",
+      "en",
+      "importance"
+    ]
+  },
+  {
+    "doc_id": 28,
+    "title": "Économie - Document 28",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Économie",
+    "length": 287,
+    "keywords": [
+      "La",
+      "finance",
+      "décentralisée",
+      "change",
+      "le"
+    ]
+  },
+  {
+    "doc_id": 29,
+    "title": "Économie - Document 29",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Économie",
+    "length": 267,
+    "keywords": [
+      "L'automatisation",
+      "affecte",
+      "l'emploi",
+      "dans",
+      "de"
+    ]
+  },
+  {
+    "doc_id": 30,
+    "title": "Économie - Document 30",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Économie",
+    "length": 287,
+    "keywords": [
+      "L'économie",
+      "de",
+      "partage",
+      "se",
+      "développe"
+    ]
+  },
+  {
+    "doc_id": 31,
+    "title": "Santé - Document 31",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Santé",
+    "length": 311,
+    "keywords": [
+      "La",
+      "santé",
+      "mentale",
+      "reçoit",
+      "de"
+    ]
+  },
+  {
+    "doc_id": 32,
+    "title": "Santé - Document 32",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Santé",
+    "length": 283,
+    "keywords": [
+      "Les",
+      "vaccins",
+      "ont",
+      "sauvé",
+      "des"
+    ]
+  },
+  {
+    "doc_id": 33,
+    "title": "Santé - Document 33",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Santé",
+    "length": 275,
+    "keywords": [
+      "La",
+      "télémédecine",
+      "permet",
+      "des",
+      "consultations"
+    ]
+  },
+  {
+    "doc_id": 34,
+    "title": "Santé - Document 34",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Santé",
+    "length": 299,
+    "keywords": [
+      "Les",
+      "traitements",
+      "personnalisés",
+      "améliorent",
+      "les"
+    ]
+  },
+  {
+    "doc_id": 35,
+    "title": "Santé - Document 35",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Santé",
+    "length": 299,
+    "keywords": [
+      "La",
+      "santé",
+      "mentale",
+      "est",
+      "essentielle"
+    ]
+  },
+  {
+    "doc_id": 36,
+    "title": "Santé - Document 36",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Santé",
+    "length": 267,
+    "keywords": [
+      "Les",
+      "wearables",
+      "surveillent",
+      "la",
+      "santé"
+    ]
+  },
+  {
+    "doc_id": 37,
+    "title": "Santé - Document 37",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Santé",
+    "length": 275,
+    "keywords": [
+      "L'intelligence",
+      "artificielle",
+      "aide",
+      "au",
+      "diagnostic"
+    ]
+  },
+  {
+    "doc_id": 38,
+    "title": "Santé - Document 38",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Santé",
+    "length": 283,
+    "keywords": [
+      "La",
+      "recherche",
+      "sur",
+      "le",
+      "cancer"
+    ]
+  },
+  {
+    "doc_id": 39,
+    "title": "Santé - Document 39",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Santé",
+    "length": 275,
+    "keywords": [
+      "La",
+      "prévention",
+      "est",
+      "souvent",
+      "meilleure"
+    ]
+  },
+  {
+    "doc_id": 40,
+    "title": "Santé - Document 40",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Santé",
+    "length": 259,
+    "keywords": [
+      "La",
+      "nutrition",
+      "affecte",
+      "directement",
+      "la"
+    ]
+  },
+  {
+    "doc_id": 41,
+    "title": "Éducation - Document 41",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Éducation",
+    "length": 315,
+    "keywords": [
+      "L'apprentissage",
+      "en",
+      "ligne",
+      "se",
+      "généralise"
+    ]
+  },
+  {
+    "doc_id": 42,
+    "title": "Éducation - Document 42",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Éducation",
+    "length": 315,
+    "keywords": [
+      "Les",
+      "compétences",
+      "digitales",
+      "sont",
+      "essentielles"
+    ]
+  },
+  {
+    "doc_id": 43,
+    "title": "Éducation - Document 43",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Éducation",
+    "length": 307,
+    "keywords": [
+      "L'éducation",
+      "personnalisée",
+      "améliore",
+      "les",
+      "résultats"
+    ]
+  },
+  {
+    "doc_id": 44,
+    "title": "Éducation - Document 44",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Éducation",
+    "length": 287,
+    "keywords": [
+      "Les",
+      "MOOCs",
+      "permettent",
+      "un",
+      "accès"
+    ]
+  },
+  {
+    "doc_id": 45,
+    "title": "Éducation - Document 45",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Éducation",
+    "length": 295,
+    "keywords": [
+      "La",
+      "réalité",
+      "augmentée",
+      "aide",
+      "à"
+    ]
+  },
+  {
+    "doc_id": 46,
+    "title": "Éducation - Document 46",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Éducation",
+    "length": 315,
+    "keywords": [
+      "Les",
+      "compétences",
+      "soft",
+      "sont",
+      "de"
+    ]
+  },
+  {
+    "doc_id": 47,
+    "title": "Éducation - Document 47",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Éducation",
+    "length": 291,
+    "keywords": [
+      "L'éducation",
+      "continue",
+      "tout",
+      "au",
+      "long"
+    ]
+  },
+  {
+    "doc_id": 48,
+    "title": "Éducation - Document 48",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Éducation",
+    "length": 299,
+    "keywords": [
+      "Les",
+      "jeux",
+      "sérieux",
+      "rendent",
+      "l'apprentissage"
+    ]
+  },
+  {
+    "doc_id": 49,
+    "title": "Éducation - Document 49",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Éducation",
+    "length": 331,
+    "keywords": [
+      "L'intelligence",
+      "artificielle",
+      "peut",
+      "personnaliser",
+      "les"
+    ]
+  },
+  {
+    "doc_id": 50,
+    "title": "Éducation - Document 50",
+    "source": "Local Dataset",
+    "url": "N/A",
+    "category": "Éducation",
+    "length": 303,
+    "keywords": [
+      "La",
+      "collaboration",
+      "internationale",
+      "enrichit",
+      "l'éducation"
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+Titre: Technologie - Document 6
+Source: Dataset Local - Technologie
+Longueur: 315 caractères
+==================================================
+Le machine learning permet aux systèmes d'apprendre de manière autonome.Le machine learning permet aux systèmes d'apprendre de manière autonome. Le machine learning permet aux systèmes d'apprendre de manière autonome de manière significative. Le machine learning permet aux systèmes d'apprendre de manière autonome.

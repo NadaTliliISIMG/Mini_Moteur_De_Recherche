@@ -1,0 +1,15 @@
+ -pour data local : 
+	"Q1": "intelligence artificielle et apprentissage automatique",
+	"Q2": "sécurité informatique et protection des données",
+	"Q3": "impact",
+	"Q4": "économie mondiale et développement durable",
+	"Q5": "apprentissage automatique et intelligence artificielle"
+
+
+ -pour data from web : 
+     	"Q1": "film captivant et scénario bien écrit",
+     	"Q2": "interprétation des acteurs performance",
+     	"Q3": "réalisation direction artistique cinématographique",
+     	"Q4": "film d'action suspense et aventure",
+     	"Q5": "émotion ressenti touchant poignant"
+     

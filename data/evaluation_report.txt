@@ -1,0 +1,55 @@
+============================================================
+RAPPORT D'ÉVALUATION DU SYSTÈME DE RECHERCHE
+============================================================
+
+1. INFORMATIONS GÉNÉRALES
+----------------------------------------
+Date: 2025-12-15 21:33:49
+Nombre de requêtes testées: 5
+Profondeur d'évaluation (k): 10
+Nombre de documents: 50
+
+2. REQUÊTES DE TEST
+----------------------------------------
+Q1: intelligence artificielle et apprentissage automatique
+Q2: sécurité informatique et protection des données
+Q3: impact
+Q4: économie mondiale et développement durable
+Q5: apprentissage automatique et intelligence artificielle
+
+3. RÉSULTATS PAR REQUÊTE
+----------------------------------------
+query_id                                                  query  vectorial_precision  boolean_precision  vectorial_recall  boolean_recall  vectorial_f1  boolean_f1
+      Q1 intelligence artificielle et apprentissage automatique                0.100              0.000             0.100           0.000         0.100       0.000
+      Q2        sécurité informatique et protection des données                0.300              0.000             0.300           0.000         0.300       0.000
+      Q3                                                 impact                0.100              0.100             0.100           0.100         0.100       0.100
+      Q4             économie mondiale et développement durable                0.300              0.000             0.300           0.000         0.300       0.000
+      Q5 apprentissage automatique et intelligence artificielle                0.400              0.000             0.400           0.000         0.400       0.000
+
+4. MOYENNES GLOBALES
+----------------------------------------
+   Metric  Vectorial  Boolean
+Precision      0.240    0.020
+   Recall      0.240    0.020
+ F1-Score      0.240    0.020
+
+5. ANALYSE ET INTERPRÉTATION
+----------------------------------------
+Précision: Proportion de documents pertinents parmi ceux retournés
+Rappel: Proportion de documents pertinents retrouvés
+F1-Score: Moyenne harmonique de la précision et du rappel
+
+Observations :
+- Le modèle vectoriel obtient de meilleures performances que le booléen (F1: 0.240 vs 0.020)
+- Amélioration du F1-score: 0.220
+- La recherche vectorielle est plus adaptée aux requêtes longues ou complexes
+- La recherche booléenne AND stricte peut être trop restrictive
+
+6. RECOMMANDATIONS
+----------------------------------------
+1. Utiliser le modèle vectoriel pour les recherches générales ou complexes
+2. Utiliser le modèle booléen pour les recherches exactes
+3. Ajuster les opérateurs (AND/OR) selon la nature de la requête
+4. Améliorer le prétraitement des textes et la normalisation
+5. Ajouter l'expansion de requêtes ou synonymes pour améliorer le rappel
+6. Augmenter le nombre de documents pour mieux distinguer les modèles
